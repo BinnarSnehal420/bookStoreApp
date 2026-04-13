@@ -1,0 +1,64 @@
+[
+  {
+    "id": 1,
+    "name": "Story Book",
+    "title": "lorem , ipsum dolor sit amet documentation config",
+    "prize": 0,
+    "Category": "Free",
+    "image": "https://img.freepik.com/free-vector/hand-drawn-flat-design-stack-books-illustration_23-2149341898.jpg"
+  },
+
+  {
+    "id": 2,
+    "name": "Sports Book",
+    "title": "lorem , ipsum dolor sit amet documentation config",
+    "prize": 200,
+    "Category": "sports",
+    "image": "https://img.freepik.com/free-vector/hand-drawn-flat-design-stack-books-illustration_23-2149341898.jpg"
+  },
+
+  {
+    "id": 3,
+    "name": "Music Book",
+    "title": "lorem , ipsum dolor sit amet documentation config",
+    "prize": 50,
+    "Category": "Song",
+    "image": "https://img.freepik.com/free-vector/hand-drawn-flat-design-stack-books-illustration_23-2149341898.jpg"
+  },
+
+  {
+    "id": 4,
+    "name": "Story Book",
+    "title": "lorem , ipsum dolor sit amet documentation config",
+    "prize": 0,
+    "Category": "Free",
+    "image": "https://img.freepik.com/free-vector/hand-drawn-flat-design-stack-books-illustration_23-2149341898.jpg"
+  },
+
+  {
+    "id": 5,
+    "name": "Story Book",
+    "title": "lorem , ipsum dolor sit amet documentation config",
+    "prize": 0,
+    "Category": "Free",
+    "image": "https://img.freepik.com/free-vector/hand-drawn-flat-design-stack-books-illustration_23-2149341898.jpg"
+  },
+
+  {
+    "id": 6,
+    "name": "Story Book",
+    "title": "lorem , ipsum dolor sit amet documentation config",
+    "prize": 0,
+    "Category": "Free",
+    "image": "https://img.freepik.com/free-vector/hand-drawn-flat-design-stack-books-illustration_23-2149341898.jpg"
+  },
+
+  {
+    "id": 7,
+    "name": "comedy Book",
+    "title": "lorem , ipsum dolor sit amet documentation config",
+    "prize": 190,
+    "Category": "Entainment",
+    "image": "https://img.freepik.com/free-vector/hand-drawn-flat-design-stack-books-illustration_23-2149341898.jpg"
+  }
+]
